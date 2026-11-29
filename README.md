@@ -1,39 +1,38 @@
 # CantantesApp
 
-**A shared event agenda for artists and organizers.**
+Una agenda compartida para artistas y organizadores.
 
-Mobile application project by [Johan Nicolás Parra Chavarro](https://github.com/TheParranda05), Systems Engineering student at UNIMINUTO.
+Proyecto de aplicación móvil de [Johan Nicolás Parra Chavarro](https://github.com/TheParranda05), estudiante de Ingeniería de Sistemas en UNIMINUTO.
 
-## The problem
+## Para qué sirve
 
-Artists need to know which events are coming up, while the organizing team needs to add events and keep the schedule up to date. CantantesApp brings those two needs into a shared agenda.
+Los artistas necesitan consultar sus próximos eventos y el equipo organizador necesita mantener la programación al día. CantantesApp reúne esas dos tareas en una misma agenda.
 
-## How it works
+## Cómo funciona
 
-1. The organizing team adds events to the agenda.
-2. Artists consult their upcoming events in the mobile application.
-3. The agenda supports adding further events as the program grows.
+1. El equipo organizador añade los eventos.
+2. Los artistas consultan sus próximos compromisos desde la aplicación.
+3. Se pueden añadir nuevos eventos a medida que cambia la programación.
 
-## My contribution
+## Mi trabajo
 
-I developed the mobile application to support event scheduling for artists and the organizing team. This is part of my project-based development experience.
+Desarrollé la aplicación móvil para apoyar la organización de los eventos y su consulta por parte de los artistas. Forma parte de mi experiencia en proyectos.
 
-## Portfolio status
+## Qué hay en este repositorio
 
-This repository presents the project and its purpose. **Source code and installable builds are not published here yet.** The implementation package still needs a full review before public distribution. No artist records, private schedules or credentials are included.
+Por ahora contiene la presentación del proyecto. **El código y los instaladores todavía no están publicados.** Falta revisar el paquete completo antes de compartirlo.
 
-For my public source-code project, see [PaintOps — React, Express, MySQL and Capacitor](https://github.com/TheParranda05/PaintOps).
+No se incluyen datos de artistas, agendas privadas ni credenciales.
 
-## Español
+Para ver un proyecto con código publicado, puedes revisar [PaintOps](https://github.com/TheParranda05/PaintOps).
 
-### Una agenda compartida para artistas y organizadores
+[Mi perfil de GitHub](https://github.com/TheParranda05) · [LinkedIn](https://www.linkedin.com/in/johan-nicol%C3%A1s-parra-chavarro-474a43147/)
 
-Desarrollé CantantesApp para que los artistas puedan consultar sus próximos eventos y el equipo organizador pueda añadir eventos y gestionar la programación desde una misma agenda.
+<details>
+<summary>English summary</summary>
 
-El proyecto responde a dos necesidades: dar visibilidad de los compromisos a los artistas y facilitar la organización de una programación que continúa creciendo.
+CantantesApp is a mobile project with a shared event agenda. Organizers add events, and artists check their upcoming schedule.
 
-Este repositorio contiene la presentación del proyecto. El código y los instaladores todavía no se publican aquí.
+This repository currently contains the project presentation. Source code and installable builds have not been published yet.
 
----
-
-[GitHub profile](https://github.com/TheParranda05) · [LinkedIn](https://www.linkedin.com/in/johan-nicol%C3%A1s-parra-chavarro-474a43147/)
+</details>
