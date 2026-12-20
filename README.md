@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="capturas/portada.png" width="100%" alt="CantantesApp: Tu talento. Tu agenda. App móvil hecha en Flutter.">
+  <img src="capturas/portada.png" width="100%" alt="Portada de CantantesApp: aplicación móvil en Flutter para la gestión de agendas de artistas y organizadores.">
 </div>
 
 # CantantesApp
