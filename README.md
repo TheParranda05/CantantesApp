@@ -4,7 +4,7 @@
 
 # CantantesApp
 
-**Tu talento. Tu agenda.** Una agenda compartida para que los organizadores registren sus eventos y los artistas consulten sus próximas fechas sin perderlas entre mensajes.
+**Tu talento. Tu agenda.** Aplicación móvil para la gestión compartida de agendas de artistas y organizadores: los organizadores registran eventos y los artistas consultan sus próximas fechas.
 
 Proyecto de aplicación móvil de [Johan Nicolás Parra Chavarro](https://github.com/TheParranda05), estudiante de Ingeniería de Sistemas en UNIMINUTO.
 
@@ -16,7 +16,7 @@ Proyecto de aplicación móvil de [Johan Nicolás Parra Chavarro](https://github
 
 ## Cómo se ve
 
-Capturas reales de la app en el emulador. Está en modo oscuro, en español y con datos de prueba.
+Capturas reales de la aplicación en el emulador, en modo oscuro y con datos de prueba.
 
 <table>
   <tr>
@@ -31,11 +31,11 @@ Capturas reales de la app en el emulador. Está en modo oscuro, en español y co
 
 ## Mi trabajo
 
-Desarrollé la aplicación móvil en **Flutter**: pantallas, navegación, calendario, flujo para crear eventos y almacenamiento local con SQLite. El proyecto hace parte de mi portafolio y lo presento como experiencia de desarrollo móvil.
+Desarrollé la aplicación móvil en **Flutter**: pantallas, navegación, calendario, flujo de creación de eventos y almacenamiento local con SQLite. El proyecto forma parte de mi portafolio como experiencia de desarrollo móvil.
 
 ## Estado
 
-Por ahora este repositorio contiene la **presentación y capturas** del proyecto. **El código fuente y los instaladores todavía no están publicados**: falta revisar el paquete completo antes de compartirlo. No se incluyen datos de artistas, agendas privadas ni credenciales.
+Por el momento, este repositorio contiene la **presentación y las capturas** del proyecto. **El código fuente y los instaladores no están publicados**: el paquete completo está pendiente de revisión antes de compartirse. No se incluyen datos de artistas, agendas privadas ni credenciales.
 
 Si quieres ver código publicado, revisa [PaintOps](https://github.com/TheParranda05/PaintOps) o mis [pruebas automatizadas de QA](https://github.com/TheParranda05/prueba-qa-nicolas).
 
@@ -46,7 +46,7 @@ Si quieres ver código publicado, revisa [PaintOps](https://github.com/TheParran
 
 <br>
 
-**CantantesApp** is a shared event agenda for artists and organizers, built with Flutter. Organizers add events and artists check their upcoming schedule. The screenshots show the app running in dark mode with test data.
+**CantantesApp** is a mobile application for shared event agendas of artists and organizers, built with Flutter. Organizers add events and artists check their upcoming schedule. The screenshots show the app running in dark mode with test data.
 
 This repository currently contains the presentation and real captures. Source code and installable builds have not been published yet; the package still needs a full review before it is shared.
 
